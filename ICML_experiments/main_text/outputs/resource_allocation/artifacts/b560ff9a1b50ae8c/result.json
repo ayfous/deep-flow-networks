@@ -1,0 +1,13 @@
+{
+  "dataset": "RA",
+  "model": "LSET",
+  "run_id": "b560ff9a1b50ae8c",
+  "run_ok": true,
+  "seed": 0,
+  "solution_quality_ratio": 1.6953214149866864,
+  "solve_time_s": 3600.006681919098,
+  "test_mse_norm": 0.0009252356774716949,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 4457,
+  "true_opt": 2629
+}

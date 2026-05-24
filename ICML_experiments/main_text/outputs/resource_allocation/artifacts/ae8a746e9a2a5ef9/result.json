@@ -1,0 +1,13 @@
+{
+  "dataset": "RA",
+  "model": "DFN",
+  "run_id": "ae8a746e9a2a5ef9",
+  "run_ok": true,
+  "seed": 4,
+  "solution_quality_ratio": 1.2017102615694164,
+  "solve_time_s": 0.186906099319458,
+  "test_mse_norm": 0.00047095383245808383,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 7167,
+  "true_opt": 5964
+}

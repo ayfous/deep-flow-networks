@@ -1,0 +1,13 @@
+{
+  "dataset": "Quad",
+  "model": "DFN",
+  "run_id": "dfe52b8039ef6fba",
+  "run_ok": true,
+  "seed": 3,
+  "solution_quality_ratio": 8.40180417,
+  "solve_time_s": 1.909553,
+  "test_mse_norm": 0.003546015629544854,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 27183.204598,
+  "true_opt": 3235.400881
+}

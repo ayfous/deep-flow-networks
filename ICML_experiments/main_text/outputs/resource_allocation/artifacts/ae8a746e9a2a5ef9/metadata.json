@@ -1,0 +1,44 @@
+{
+  "dataset_params": {
+    "K": 2000,
+    "c_max": 1000,
+    "c_min": 1,
+    "num_nodes": 16,
+    "seed": 4,
+    "x_max": 50
+  },
+  "dataset_type": "resource_allocation",
+  "model_params": {
+    "alpha": 0.005,
+    "beta": -2,
+    "big_cap": 1000000,
+    "big_cost": 1000000,
+    "input_dim": 16,
+    "layer_sizes": [
+      32,
+      100,
+      32
+    ]
+  },
+  "model_type": "DFN",
+  "optimization_params": {
+    "budget_range": [
+      0,
+      30
+    ],
+    "time_limit": 3600,
+    "x_max": 50,
+    "x_min": 0
+  },
+  "train_params": {
+    "batch_size": 8,
+    "epochs": 1000,
+    "eps": 1e-08,
+    "lr": 0.01,
+    "seed": 4,
+    "test_frac": 0.15,
+    "train_mse_mode": "loader",
+    "val_frac": 0.15,
+    "weight_decay": 0
+  }
+}

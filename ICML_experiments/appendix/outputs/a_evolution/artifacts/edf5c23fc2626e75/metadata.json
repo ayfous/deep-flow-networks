@@ -1,0 +1,38 @@
+{
+  "checkpoint_epoch": 700,
+  "dataset_cfg": {
+    "K": 2000,
+    "dim": 16,
+    "eigen_max": 15,
+    "eigen_min": 1,
+    "seed": 1,
+    "x_max": 50,
+    "x_min": -50
+  },
+  "experiment": "a_evolution",
+  "model_cfg": {
+    "alpha": 0.005,
+    "beta": -2,
+    "big_cap": 1000000,
+    "big_cost": 1000000,
+    "input_dim": 16,
+    "layer_sizes": [
+      32,
+      100,
+      32
+    ]
+  },
+  "seed": 1,
+  "time_limit": 3600,
+  "train_cfg": {
+    "batch_size": 8,
+    "device": "cpu",
+    "epochs": 1000,
+    "eps": 1e-08,
+    "seed": 1,
+    "test_frac": 0.15,
+    "train_mse_mode": "batch",
+    "val_frac": 0.15,
+    "weight_decay": 0
+  }
+}

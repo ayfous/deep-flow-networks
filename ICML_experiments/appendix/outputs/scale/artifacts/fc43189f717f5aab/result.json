@@ -1,0 +1,15 @@
+{
+  "K": 4000,
+  "dim": 24,
+  "epochs": 1000,
+  "model": "MLP",
+  "run_id": "fc43189f717f5aab",
+  "run_ok": true,
+  "scale": "large",
+  "seed": 0,
+  "solve_time_s": 3600.299890166032,
+  "target_params": 50000,
+  "test_mse_norm": 0.020177534576505424,
+  "time_limit_s": 3600,
+  "train_time_s": 317.9073432919686
+}

@@ -1,0 +1,15 @@
+{
+  "K": 4000,
+  "dim": 24,
+  "epochs": 1000,
+  "model": "DFN-fixedA",
+  "run_id": "fc1e4d2c3807a82a",
+  "run_ok": true,
+  "scale": "large",
+  "seed": 0,
+  "solve_time_s": 0.3459677080390975,
+  "target_params": 50000,
+  "test_mse_norm": 0.06345288394639889,
+  "time_limit_s": 3600,
+  "train_time_s": 3378.487171167042
+}

@@ -1,0 +1,9 @@
+{
+  "epochs": 1000,
+  "model": "MLP",
+  "noise_ratio": 0,
+  "run_id": "328a954656b5603a",
+  "run_ok": true,
+  "seed": 0,
+  "test_mse_norm": 0.01582475078602632
+}

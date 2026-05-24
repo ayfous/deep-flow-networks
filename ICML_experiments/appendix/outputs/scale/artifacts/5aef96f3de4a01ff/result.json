@@ -1,0 +1,15 @@
+{
+  "K": 6000,
+  "dim": 32,
+  "epochs": 1000,
+  "model": "LSET",
+  "run_id": "5aef96f3de4a01ff",
+  "run_ok": true,
+  "scale": "xlarge",
+  "seed": 0,
+  "solve_time_s": 3600.4061496250215,
+  "target_params": 100000,
+  "test_mse_norm": 0.10315823899375068,
+  "time_limit_s": 3600,
+  "train_time_s": 826.4462420829805
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "MDVSP",
+  "model": "DFN",
+  "run_id": "65e6086b7875762a",
+  "run_ok": true,
+  "seed": 3,
+  "solution_quality_ratio": 1.0017204854812092,
+  "solve_time_s": 0.06870603561401367,
+  "test_mse_norm": 5.58282023727467e-07,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 855880,
+  "true_opt": 854410
+}

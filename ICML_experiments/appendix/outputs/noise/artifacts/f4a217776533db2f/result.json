@@ -1,0 +1,9 @@
+{
+  "epochs": 1000,
+  "model": "DFN",
+  "noise_ratio": 0.05,
+  "run_id": "f4a217776533db2f",
+  "run_ok": true,
+  "seed": 1,
+  "test_mse_norm": 0.0082744314831992
+}

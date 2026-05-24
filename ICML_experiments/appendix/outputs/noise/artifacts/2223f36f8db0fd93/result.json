@@ -1,0 +1,9 @@
+{
+  "epochs": 1000,
+  "model": "LSET",
+  "noise_ratio": 0.05,
+  "run_id": "2223f36f8db0fd93",
+  "run_ok": true,
+  "seed": 1,
+  "test_mse_norm": 0.07765921822438637
+}

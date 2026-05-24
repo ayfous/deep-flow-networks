@@ -1,0 +1,13 @@
+{
+  "dataset": "MDVSP",
+  "model": "MLP",
+  "run_id": "76e8933eab87e3c1",
+  "run_ok": true,
+  "seed": 4,
+  "solution_quality_ratio": 1.004550291218638,
+  "solve_time_s": 4.4976441860198975,
+  "test_mse_norm": 2.37209719640911e-05,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 1434980,
+  "true_opt": 1428480
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deep-flow-networks"
+version = "0.1.0"
+description = "Deep Flow Networks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "torch",
+  "cppimport",
+  "pybind11",
+]
+
+[project.optional-dependencies]
+optimization = ["gurobipy"]
+notebooks = ["jupyter"]
+
+[tool.setuptools]
+packages = ["dfn"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+dfn = ["lemon_mcf.cpp"]

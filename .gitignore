@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.lock
+.ipynb_checkpoints/
+.virtual_documents/
+.rendered.*
+build/
+dist/
+*.egg-info/
+ICML_experiments/**/runs/
+ICML_experiments/**/training_cache/
+checkpoint.pt
+solver_logs/
+*.log

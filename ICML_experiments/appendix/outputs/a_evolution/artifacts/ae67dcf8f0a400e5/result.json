@@ -1,0 +1,9 @@
+{
+  "A_l1_delta": 1761,
+  "A_log_pdet": 46.712213904008195,
+  "checkpoint_epoch": 700,
+  "run_id": "ae67dcf8f0a400e5",
+  "run_ok": true,
+  "seed": 0,
+  "solve_time_s": 0.485563958005514
+}

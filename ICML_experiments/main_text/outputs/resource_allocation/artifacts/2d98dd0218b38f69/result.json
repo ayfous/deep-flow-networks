@@ -1,0 +1,13 @@
+{
+  "dataset": "RA",
+  "model": "MLP",
+  "run_id": "2d98dd0218b38f69",
+  "run_ok": true,
+  "seed": 4,
+  "solution_quality_ratio": 1.062038900067069,
+  "solve_time_s": 13.494827032089233,
+  "test_mse_norm": 0.0008417930384166538,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 6334,
+  "true_opt": 5964
+}

@@ -1,0 +1,40 @@
+{
+  "dataset_params": {
+    "K": 2000,
+    "dim": 16,
+    "eigen_max": 15,
+    "eigen_min": 1,
+    "seed": 0,
+    "x_max": 50,
+    "x_min": -50
+  },
+  "dataset_type": "quadratic",
+  "model_params": {
+    "hidden_dims": [
+      150,
+      150
+    ],
+    "in_dim": 16
+  },
+  "model_type": "MLP",
+  "optimization_params": {
+    "budget_range": [
+      -30,
+      30
+    ],
+    "time_limit": 3600,
+    "x_max": 50,
+    "x_min": -50
+  },
+  "train_params": {
+    "batch_size": 8,
+    "epochs": 1000,
+    "eps": 1e-08,
+    "lr": 0.001,
+    "seed": 0,
+    "test_frac": 0.15,
+    "train_mse_mode": "loader",
+    "val_frac": 0.15,
+    "weight_decay": 0
+  }
+}

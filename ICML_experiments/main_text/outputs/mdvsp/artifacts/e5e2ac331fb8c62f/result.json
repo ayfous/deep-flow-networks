@@ -1,0 +1,13 @@
+{
+  "dataset": "MDVSP",
+  "model": "LSET",
+  "run_id": "e5e2ac331fb8c62f",
+  "run_ok": true,
+  "seed": 4,
+  "solution_quality_ratio": 1.0016591061827957,
+  "solve_time_s": 121.5762939453125,
+  "test_mse_norm": 5.79480289464603e-06,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 1430850,
+  "true_opt": 1428480
+}

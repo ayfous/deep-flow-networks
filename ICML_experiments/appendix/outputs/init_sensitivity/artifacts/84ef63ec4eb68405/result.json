@@ -1,0 +1,7 @@
+{
+  "init_mode": "lset",
+  "run_id": "84ef63ec4eb68405",
+  "run_ok": true,
+  "seed": 1,
+  "test_mse_norm": 0.07662893570959568
+}

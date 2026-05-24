@@ -1,0 +1,13 @@
+{
+  "dataset": "Quad",
+  "model": "MLP",
+  "run_id": "556e49d9b13da8fb",
+  "run_ok": true,
+  "seed": 2,
+  "solution_quality_ratio": 18.621995039999998,
+  "solve_time_s": 84.75989,
+  "test_mse_norm": 0.01155529219036301,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 57447.589092,
+  "true_opt": 3084.932037
+}

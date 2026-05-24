@@ -1,0 +1,7 @@
+{
+  "init_mode": "mlp",
+  "run_id": "08a614b89ecd13da",
+  "run_ok": true,
+  "seed": 1,
+  "test_mse_norm": 0.010913343116020163
+}

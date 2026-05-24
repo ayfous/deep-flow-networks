@@ -1,0 +1,32 @@
+{
+  "dataset_cfg": {
+    "K": 2000,
+    "dim": 16,
+    "eigen_max": 15,
+    "eigen_min": 1,
+    "noise_std": 3201.3634765625,
+    "seed": 2,
+    "x_max": 50,
+    "x_min": -50
+  },
+  "experiment": "noise",
+  "model": "LSET",
+  "model_cfg": {
+    "T": 0.05,
+    "in_dim": 16,
+    "n_pieces": 1570
+  },
+  "noise_ratio": 0.05,
+  "seed": 2,
+  "train_cfg": {
+    "batch_size": 8,
+    "device": "cpu",
+    "epochs": 1000,
+    "eps": 1e-08,
+    "seed": 2,
+    "test_frac": 0.15,
+    "train_mse_mode": "batch",
+    "val_frac": 0.15,
+    "weight_decay": 0
+  }
+}

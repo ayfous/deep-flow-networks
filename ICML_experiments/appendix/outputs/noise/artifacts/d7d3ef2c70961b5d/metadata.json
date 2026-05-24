@@ -1,0 +1,34 @@
+{
+  "dataset_cfg": {
+    "K": 2000,
+    "dim": 16,
+    "eigen_max": 15,
+    "eigen_min": 1,
+    "noise_std": 12805.45390625,
+    "seed": 2,
+    "x_max": 50,
+    "x_min": -50
+  },
+  "experiment": "noise",
+  "model": "MLP",
+  "model_cfg": {
+    "hidden_dims": [
+      150,
+      150
+    ],
+    "in_dim": 16
+  },
+  "noise_ratio": 0.2,
+  "seed": 2,
+  "train_cfg": {
+    "batch_size": 8,
+    "device": "cpu",
+    "epochs": 1000,
+    "eps": 1e-08,
+    "seed": 2,
+    "test_frac": 0.15,
+    "train_mse_mode": "batch",
+    "val_frac": 0.15,
+    "weight_decay": 0
+  }
+}

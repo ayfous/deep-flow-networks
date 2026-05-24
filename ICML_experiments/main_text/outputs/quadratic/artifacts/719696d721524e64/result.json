@@ -1,0 +1,13 @@
+{
+  "dataset": "Quad",
+  "model": "LSET",
+  "run_id": "719696d721524e64",
+  "run_ok": true,
+  "seed": 3,
+  "solution_quality_ratio": 14.65523171,
+  "solve_time_s": 3600.157115,
+  "test_mse_norm": 0.057991250778237975,
+  "time_limit_s": 3600,
+  "true_at_model_solution": 47415.549583,
+  "true_opt": 3235.400881
+}

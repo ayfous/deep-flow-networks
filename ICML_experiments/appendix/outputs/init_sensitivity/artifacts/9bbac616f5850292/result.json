@@ -1,0 +1,7 @@
+{
+  "init_mode": "random_ab",
+  "run_id": "9bbac616f5850292",
+  "run_ok": true,
+  "seed": 2,
+  "test_mse_norm": 0.0023145592445507645
+}
